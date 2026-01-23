@@ -1,0 +1,224 @@
+(footprint "INDC6060X300"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "<b>INDUCTOR</b>")
+	(property "Reference" "REF**"
+		(at -1.526665 -4.189525 0)
+		(layer "F.SilkS")
+		(uuid "2b3587f7-4db1-4492-abe1-966cd51fd21c")
+		(effects
+			(font
+				(size 1.001079 1.001079)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "INDC6060X300"
+		(at 2.9232 4.219615 0)
+		(layer "F.Fab")
+		(uuid "8b38292e-eb3b-4ea0-a158-33cd78fb7aed")
+		(effects
+			(font
+				(size 1.001094 1.001094)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "29ba325d-e340-41ea-a1ff-32590f0dec9a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7ae1ad7-86e3-4de0-9c3a-b85e9b4876b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5b44b1d-16d6-4c25-b0e1-06a09557432c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3 -3)
+		(end 3.4 -3)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8a6d1cf0-05ad-4956-9ad6-be6ccb3af04f")
+	)
+	(fp_line
+		(start -3 -2.25)
+		(end -3 -3)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b374e334-eee1-4023-92ef-4c2c32e7f388")
+	)
+	(fp_line
+		(start -3 2.25)
+		(end -3 3)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1e16683c-cb05-4671-b9b6-7d42d47df95a")
+	)
+	(fp_line
+		(start -3 3)
+		(end 3.4 3)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "50afdcf9-ae27-48d1-be6c-cafd196260e9")
+	)
+	(fp_line
+		(start 3.4 -3)
+		(end 3.4 -2.25)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bc19f5fa-0078-4a2d-95db-5fcbb9a31977")
+	)
+	(fp_line
+		(start 3.4 3)
+		(end 3.4 2.25)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cf184c75-1361-4c4b-a55a-5758247f46fe")
+	)
+	(fp_line
+		(start -4.6 -3.35)
+		(end 5 -3.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3c463856-3a3a-4e4e-96ef-b266e8db3164")
+	)
+	(fp_line
+		(start -4.6 3.35)
+		(end -4.6 -3.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "645d8fe6-c7c3-4fa2-9e3c-35e91311d6b8")
+	)
+	(fp_line
+		(start 5 -3.35)
+		(end 5 3.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b86ec26a-62f4-44c6-a5a5-288131d14e17")
+	)
+	(fp_line
+		(start 5 3.35)
+		(end -4.6 3.35)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "59e3016b-1d46-4cd0-b2dd-4d6e50f6aa8e")
+	)
+	(fp_line
+		(start -3 -2.25)
+		(end -3 2.25)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f75f4538-02d5-4f7a-8a19-7c79bab0c519")
+	)
+	(fp_line
+		(start 3.4 -2.25)
+		(end 3.4 2.25)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "27178074-2f40-4fb8-96a4-f9c958ba9139")
+	)
+	(fp_poly
+		(pts
+			(xy -3.50044 -1.25) (xy -3 -1.25) (xy -3 1.25016) (xy -3.50044 1.25016)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.Fab")
+		(uuid "d058f330-d100-4c67-a7b7-542a36bce679")
+	)
+	(fp_poly
+		(pts
+			(xy 3.00379 -1.25) (xy 3.5 -1.25) (xy 3.5 1.25158) (xy 3.00379 1.25158)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.Fab")
+		(uuid "02d92b19-d369-40d7-ba95-54add9ea7b98")
+	)
+	(pad "1" smd rect
+		(at -3.025 0)
+		(size 1.7 2.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "82b8d1a8-b307-42ff-b430-d636c2a61767")
+	)
+	(pad "2" smd rect
+		(at 3.4 0)
+		(size 1.7 2.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "3c4d9fa5-6440-4a08-9fb8-1fa6c2c06c2d")
+	)
+)

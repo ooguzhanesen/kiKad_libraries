@@ -1,0 +1,164 @@
+(footprint "ToggleSW"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.825 -4.385 0)
+		(layer "F.SilkS")
+		(uuid "e773b5e2-1bc9-4daf-baa4-aac72e507bb3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_ATE1D-2M3-10-Z"
+		(at 5.795 4.385 0)
+		(layer "F.Fab")
+		(uuid "93c6e0d7-d078-489a-a012-7619a985ce76")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9e666b5e-516a-45bf-a5e0-36eae7a7e2d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f68bf6af-ac6c-420b-872c-06c1f9c30385")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.775 4)
+		(end -4.75 -4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2db987fb-b261-4a96-85f0-7e41be7ba339")
+	)
+	(fp_line
+		(start -4.75 -4)
+		(end 9.4 -4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5e35508a-37c0-4a46-9d10-aa049adfb0fd")
+	)
+	(fp_line
+		(start 9.375 4)
+		(end -4.775 4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "47a5fddd-827b-4252-8873-01ba7261bf05")
+	)
+	(fp_line
+		(start 9.4 -4)
+		(end 9.4 4)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "918bef5c-0687-4317-9049-a47930dea2c0")
+	)
+	(fp_circle
+		(center 10.350969 0)
+		(end 10.450969 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "385b43ad-92be-4f70-a7bb-7d39c1c4d30e")
+	)
+	(fp_line
+		(start 9.4 -2.5)
+		(end 9.4 2.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dcbe14a9-7d9f-4e94-a2e3-0e469959acff")
+	)
+	(fp_circle
+		(center 10.350969 0)
+		(end 10.450969 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "82685e8e-cf9e-4748-b94e-1255035ddc39")
+	)
+	(pad "1" thru_hole oval
+		(at -2.54 0)
+		(size 1.5 3)
+		(drill oval 0.9 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "0954fc99-e6eb-443c-b889-26d306939f17")
+	)
+	(pad "2" thru_hole oval
+		(at 2.16 0)
+		(size 1.5 3)
+		(drill oval 0.9 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "5ce6bfc3-98f6-475d-8994-26b3056ac3a4")
+	)
+	(pad "3" thru_hole oval
+		(at 6.86 0)
+		(size 1.5 3)
+		(drill oval 0.9 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "532c21a2-ba64-4ad7-b66a-31d2f8b08ffd")
+	)
+	(embedded_fonts no)
+	(model "D:/ogi/DigiKey_KitCAD_Projelerim/Library/mergened/kicad-lib/3dmodels/toggle_switch.step"
+		(offset
+			(xyz -4.5 -4 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

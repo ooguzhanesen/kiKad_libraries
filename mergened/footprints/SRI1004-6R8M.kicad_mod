@@ -1,0 +1,145 @@
+(footprint "SRI1004-6R8M"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 2.54 2.08 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f663d59d-fcb5-48da-95ef-120f43c88e6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SRI1004-6R8M"
+		(at 2.54 3.58 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e2c53f4e-9808-4476-a4dd-65446f799517")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 2.54 2.58 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c3b5c091-78f8-4468-80a9-127f268a32a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 2.54 2.58 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19e5de69-f10a-4b38-ad2d-ab4fc1f56805")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.5 -4.95)
+		(end 9.3 -4.95)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e9368eca-86d6-41e6-bfba-7319b450a435")
+	)
+	(fp_line
+		(start -1.5 0.05)
+		(end -1.5 -4.95)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "09ccd836-3c39-4bde-99d2-f548f9d89b82")
+	)
+	(fp_line
+		(start -1.5 5.05)
+		(end -1.5 0.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1fee9a77-8a17-4c2e-be9c-93602ff0496e")
+	)
+	(fp_line
+		(start 9.3 -4.95)
+		(end 9.3 5.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "92f787e0-8869-4fa1-9b7f-b54267b68c25")
+	)
+	(fp_line
+		(start 9.3 5.05)
+		(end -1.5 5.05)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "75a3d63c-1be6-4a42-ae50-c54a771053c2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 5.08 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d269a185-661b-4b65-a247-03728ce554c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 0 90)
+		(size 4 2.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "8d8d7fcd-8cca-4ad0-9c5a-6f7a85d2d90c")
+	)
+	(pad "2" smd rect
+		(at 7.85 0 90)
+		(size 4 2.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "99e14f7b-8aa4-4085-83f3-5b53877f640d")
+	)
+	(embedded_fonts no)
+	(model "D:/ogi/DigiKey_KitCAD_Projelerim/Library/mergened/kicad-lib/3dmodels/INDUCTOR.stp"
+		(offset
+			(xyz 4 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)
