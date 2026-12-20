@@ -1702,4 +1702,15 @@
 		(uuid "f58cd023-5928-4164-8686-c5808a5e8028")
 	)
 	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/IMBG32L4KBB_BGA200_10x14.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

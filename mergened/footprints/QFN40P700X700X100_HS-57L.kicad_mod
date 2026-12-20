@@ -824,4 +824,15 @@
 		(uuid "cfbcd547-7ef4-4bc6-929f-5ab6c0d70235")
 	)
 	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/PCA9450_HVQFN56_7x7mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

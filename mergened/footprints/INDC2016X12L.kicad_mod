@@ -281,4 +281,15 @@
 		(uuid "23b118a0-0fa1-4b24-8b33-5e0ffcdf16b4")
 	)
 	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/DFE201612P_2016_L.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

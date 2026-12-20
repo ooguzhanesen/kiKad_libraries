@@ -343,4 +343,15 @@
 		(uuid "120f04e9-c810-4a3c-9565-2dd69b02866b")
 	)
 	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/TLV758P_WSON6_2x2mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

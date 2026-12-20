@@ -1,0 +1,210 @@
+(footprint "ST_QFN-2L_1.6x1.0mm_DS14419"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "ST QFN-2L 1.6x1.0x0.55mm TVS, pads per ST DS14419 Rev 4 Figure 14 (0.55x0.80mm, 0.70mm gap), pad 1 = cathode")
+	(tags "QFN-2L TVS ESDA7P120-1U1M")
+	(property "Reference" "REF**"
+		(at 0 -1.5 0)
+		(layer "F.SilkS")
+		(uuid "f30e78b8-e8dc-53ca-9b92-272918bb8b79")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "ST_QFN-2L_1.6x1.0mm_DS14419"
+		(at 0 1.5 0)
+		(layer "F.Fab")
+		(uuid "6f61e2b3-a5dc-50a4-a390-f93f7552c904")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.st.com/resource/en/datasheet/esda7p120-1u1m.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be707cb4-e049-5d6f-a5c5-6f25c5e0da0e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1de0c2d6-145b-52cc-bf30-b38462d79aac")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.06 -0.66)
+		(end -1.06 0.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5120ca7c-2150-57e3-9871-ac59512afa5f")
+	)
+	(fp_line
+		(start -1.06 -0.66)
+		(end 0.8 -0.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4d7b84b3-a18f-5257-bc85-38e09cf726ad")
+	)
+	(fp_line
+		(start -1.06 0.66)
+		(end 0.8 0.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1566877a-1ff4-57c8-9de2-cfbee1a17f40")
+	)
+	(fp_line
+		(start -0.55 -0.5)
+		(end 0.8 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9eaee700-8c76-5781-8bc0-10726cf4fb99")
+	)
+	(fp_line
+		(start 0.8 -0.5)
+		(end 0.8 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "94e10e32-dedd-5d63-8574-3aea828efa0d")
+	)
+	(fp_line
+		(start 0.8 0.5)
+		(end -0.8 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d4c2db0b-36b4-5ca8-8602-3f7acfc14ae4")
+	)
+	(fp_line
+		(start -0.8 0.5)
+		(end -0.8 -0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a0f18bf3-5bf5-5c2a-ad56-33c38fb0fd69")
+	)
+	(fp_line
+		(start -0.8 -0.25)
+		(end -0.55 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f76f3326-2325-5573-8ee9-9180e6a9e5f1")
+	)
+	(fp_line
+		(start -1.15 -0.78)
+		(end 1.15 -0.78)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "09263698-0e37-5574-9038-6720f1f1cc91")
+	)
+	(fp_line
+		(start 1.15 -0.78)
+		(end 1.15 0.78)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9a3ec6a9-532f-52b3-8bcc-822b4f5adbb1")
+	)
+	(fp_line
+		(start 1.15 0.78)
+		(end -1.15 0.78)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db030b35-93f6-5b96-9b2a-a2396ca88e65")
+	)
+	(fp_line
+		(start -1.15 0.78)
+		(end -1.15 -0.78)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "086eb125-7ef2-5d8b-9d77-469ffa19809d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4890fb64-d2cd-5169-9c27-34faed040cf2")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.625 0)
+		(size 0.55 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "beead925-a449-5ebc-abdf-1a9ebf51fd91")
+	)
+	(pad "2" smd rect
+		(at 0.625 0)
+		(size 0.55 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2f1ad5bd-eb94-5634-a7bd-6898abfaa50a")
+	)
+	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/ST_QFN-2L_1.6x1.0mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

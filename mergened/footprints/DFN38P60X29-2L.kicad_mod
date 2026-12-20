@@ -339,4 +339,15 @@
 		(uuid "c134bca0-72a6-4c63-be7e-cc3fe6af0be1")
 	)
 	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/VS5V0BA1EST15R_DFN0603.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -521,4 +521,15 @@
 		(uuid "8de75379-5ba8-4c3b-bce7-eed78ae33d5b")
 	)
 	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/BGS12P2L6_TSLP6_0.7x1.1mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

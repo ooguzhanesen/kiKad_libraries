@@ -471,4 +471,15 @@
 		(uuid "124b35fe-3dad-4d67-b69b-84fc3e5650a2")
 	)
 	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/IS25WP256D_TFBGA24_6x8mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
