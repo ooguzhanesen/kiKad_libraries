@@ -1,0 +1,295 @@
+(footprint "CAPC1005X06L"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -2.244598 -2.75504 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "533a07ef-dc0c-4159-8ade-77e72e9066bb")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "CAPC1005X06L"
+		(at 2.352802 -2.120245 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6c6432a0-c42a-4998-b4df-7dd946d56462")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44fe7320-61fd-436f-ba57-9c1c36ccf5f3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "daf0fef4-2102-49c6-a04d-aad13f8a88f4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.75 0.4)
+		(end -0.75 -0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "20eac719-17af-4740-8f3d-32efd5397843")
+	)
+	(fp_line
+		(start 0 0.15)
+		(end 0 -0.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "02203988-27a1-44c2-92f2-6463fd502d41")
+	)
+	(fp_line
+		(start 0.15 0)
+		(end -0.15 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d58d572-5ceb-44bc-b2db-c82767cafad1")
+	)
+	(fp_line
+		(start 0.75 -0.4)
+		(end -0.75 -0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7be5b41b-5be1-433c-b07c-640da8821e4b")
+	)
+	(fp_line
+		(start 0.75 0.4)
+		(end -0.75 0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fb5dc3d9-d4f5-4a1e-804f-4c821697ba55")
+	)
+	(fp_line
+		(start 0.75 0.4)
+		(end 0.75 -0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "13e11bbe-98f5-4056-acec-f3cbca130eb1")
+	)
+	(fp_line
+		(start -0.75 0.4)
+		(end -0.75 -0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "37538c30-1657-4204-923e-777298edf293")
+	)
+	(fp_line
+		(start 0.75 -0.4)
+		(end -0.75 -0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f0c2b9d4-1e8b-47ee-9971-56b5dccfeb84")
+	)
+	(fp_line
+		(start 0.75 0.4)
+		(end -0.75 0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5ef550c6-b402-45cf-bfa0-01e8e7b0ff12")
+	)
+	(fp_line
+		(start 0.75 0.4)
+		(end 0.75 -0.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c419c46-628e-404a-8303-3269cf9d0675")
+	)
+	(fp_line
+		(start -0.525 0.275)
+		(end -0.525 -0.275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "04e5aed0-da1e-4232-8d3e-14fbe8a8a329")
+	)
+	(fp_line
+		(start 0.525 -0.275)
+		(end -0.525 -0.275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "bd6504ff-c5cb-4474-b1cf-6a94abf4cef6")
+	)
+	(fp_line
+		(start 0.525 0.275)
+		(end -0.525 0.275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "58864cb1-75aa-4e6a-9097-c84d3a814871")
+	)
+	(fp_line
+		(start 0.525 0.275)
+		(end 0.525 -0.275)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "5c62631b-14eb-4521-b865-8bef591169e3")
+	)
+	(fp_text_box "${REFERENCE}"
+		(start 1.20446 0.22674)
+		(end -1.08063 -0.18779)
+		(margins 0 0 0 0)
+		(angle 180)
+		(layer "F.Fab")
+		(uuid "a25e1e23-b43d-4aec-aa2a-38348030e03d")
+		(effects
+			(font
+				(face "Arial")
+				(size 0.315 0.315)
+				(thickness 0.254)
+			)
+			(justify left top)
+		)
+		(border no)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(knockout no)
+		(render_cache "REF**" 180
+			(polygon
+				(pts
+					(xy 1.036056 0.028213) (xy 1.066177 0.07222) (xy 1.078153 0.085959) (xy 1.087373 0.093589)
+					(xy 1.096951 0.098823) (xy 1.106414 0.102091) (xy 1.129649 0.10361) (xy 1.178062 0.10361)
+					(xy 1.178062 -0.03826) (xy 1.219819 -0.03826) (xy 1.219819 0.278102) (xy 1.079948 0.278102)
+					(xy 1.051638 0.276956) (xy 1.03078 0.273949) (xy 1.015822 0.269639) (xy 1.002262 0.262618)
+					(xy 0.990644 0.252764) (xy 0.980758 0.23975) (xy 0.973473 0.225014) (xy 0.969104 0.209333)
+					(xy 0.967621 0.192434) (xy 0.967674 0.191818) (xy 1.010667 0.191818) (xy 1.012514 0.20591)
+					(xy 1.017874 0.217925) (xy 1.02692 0.228382) (xy 1.038641 0.235821) (xy 1.055209 0.240817)
+					(xy 1.078217 0.242712) (xy 1.178062 0.242712) (xy 1.178062 0.139001) (xy 1.088334 0.139001)
+					(xy 1.061333 0.140673) (xy 1.043577 0.144868) (xy 1.033482 0.149697) (xy 1.025401 0.155953)
+					(xy 1.019053 0.163698) (xy 1.012755 0.177228) (xy 1.010667 0.191818) (xy 0.967674 0.191818)
+					(xy 0.969033 0.176081) (xy 0.973133 0.161442) (xy 0.979861 0.148194) (xy 0.989356 0.136097)
+					(xy 1.000804 0.126303) (xy 1.015378 0.118085) (xy 1.033686 0.111551) (xy 1.056483 0.106976)
+					(xy 1.041155 0.098492) (xy 1.031324 0.091089) (xy 1.013946 0.072508) (xy 0.996665 0.04862)
+					(xy 0.941809 -0.03826) (xy 0.994299 -0.03826)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.901398 -0.03826) (xy 0.901398 0.278102) (xy 0.6733 0.278102) (xy 0.6733 0.241481)
+					(xy 0.859641 0.241481) (xy 0.859641 0.143925) (xy 0.685129 0.143925) (xy 0.685129 0.107303)
+					(xy 0.859641 0.107303) (xy 0.859641 -0.001638) (xy 0.665972 -0.001638) (xy 0.665972 -0.03826)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.606193 -0.03826) (xy 0.606193 0.278102) (xy 0.393386 0.278102) (xy 0.393386 0.241481)
+					(xy 0.564455 0.241481) (xy 0.564455 0.142694) (xy 0.416409 0.142694) (xy 0.416409 0.106072)
+					(xy 0.564455 0.106072) (xy 0.564455 -0.03826)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.359303 0.219015) (xy 0.349398 0.24979) (xy 0.317715 0.237985) (xy 0.299697 0.229517)
+					(xy 0.304005 0.283026) (xy 0.272808 0.283026) (xy 0.274235 0.260444) (xy 0.277751 0.229729)
+					(xy 0.254639 0.239915) (xy 0.226973 0.24979) (xy 0.217067 0.219015) (xy 0.244393 0.21194)
+					(xy 0.270653 0.207782) (xy 0.256567 0.193814) (xy 0.233628 0.167141) (xy 0.259459 0.148849)
+					(xy 0.272212 0.167556) (xy 0.288945 0.195088) (xy 0.304848 0.166803) (xy 0.316911 0.148849)
+					(xy 0.3423 0.167141) (xy 0.318793 0.195045) (xy 0.306583 0.207782)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.187889 0.219015) (xy 0.177983 0.24979) (xy 0.146301 0.237985) (xy 0.128282 0.229517)
+					(xy 0.132591 0.283026) (xy 0.101393 0.283026) (xy 0.10282 0.260444) (xy 0.106336 0.229729)
+					(xy 0.083224 0.239915) (xy 0.055558 0.24979) (xy 0.045652 0.219015) (xy 0.072978 0.21194)
+					(xy 0.099239 0.207782) (xy 0.085153 0.193814) (xy 0.062213 0.167141) (xy 0.088045 0.148849)
+					(xy 0.100797 0.167556) (xy 0.11753 0.195088) (xy 0.133433 0.166803) (xy 0.145497 0.148849)
+					(xy 0.170886 0.167141) (xy 0.147379 0.195045) (xy 0.135168 0.207782)
+				)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.395 0.00002 90)
+		(size 0.48 0.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fb85c338-1693-4169-8e31-6bdaca03ef62")
+	)
+	(pad "2" smd rect
+		(at 0.395 0.00002 90)
+		(size 0.48 0.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e376549d-8e66-42cc-b334-79fb9bb54133")
+	)
+	(embedded_fonts no)
+	(model "D:/Projects/Library/kiKad_libraries/mergened/3dmodels/CAP_0402_m1005.stp"
+		(offset
+			(xyz -0.00001 0.00002 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 0)
+		)
+	)
+)
